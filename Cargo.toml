@@ -4,6 +4,7 @@ members = [
     "crates/dom-arena",
     "crates/ocel-readability",
     "crates/lipos-html",
+    "crates/ocel-image",
 ]
 
 [workspace.package]

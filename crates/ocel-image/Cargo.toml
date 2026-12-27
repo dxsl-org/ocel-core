@@ -1,0 +1,28 @@
+[package]
+name = "ocel-image"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/ocel-image"
+readme = "README.md"
+description = "Pure Safe-Rust no_std BMP, PNG, JPEG, WebP, and flat-path SVG decoder returning BGRA8888 pixels for ocel-core"
+keywords = ["no-std", "image", "svg", "webp", "png"]
+categories = ["no-std", "multimedia::images", "graphics"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+default = []
+svg = []
+desktop = ["svg"]
+
+[dependencies]
+ocel-readability = { path = "../ocel-readability", version = "0.1.0" }
+zune-core = { version = "0.5.3", default-features = false }
+zune-png = { version = "0.5.2", default-features = false }
+zune-jpeg = { version = "0.5.15", default-features = false }
+ai-image-webp = { version = "0.2.4", default-features = false }
+no_std_io = { version = "0.6", default-features = false }
