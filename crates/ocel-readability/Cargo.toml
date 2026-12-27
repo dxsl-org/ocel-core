@@ -1,0 +1,22 @@
+[package]
+name = "ocel-readability"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/ocel-readability"
+readme = "README.md"
+description = "Pure Safe-Rust no_std HTML5-subset parser, Markdown/RSS/Atom parser, and Readability article extractor built on dom-arena"
+keywords = ["html", "readability", "markdown", "rss", "no-std"]
+categories = ["no-std", "parser-implementations", "web-programming"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+default = []
+desktop = []
+
+[dependencies]
+dom-arena = { path = "../dom-arena", version = "0.1.0" }

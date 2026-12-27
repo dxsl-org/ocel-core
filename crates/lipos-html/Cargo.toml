@@ -1,0 +1,27 @@
+[package]
+name = "lipos-html"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/lipos-html"
+readme = "README.md"
+description = "Pure Safe-Rust no_std CSS cascade, Taffy web layout engine, syntax highlighter, PixelTarget renderer, and Lipos HtmlView widget"
+keywords = ["html", "css", "layout", "lipos", "no-std"]
+categories = ["no-std", "gui", "rendering", "web-programming"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+default = []
+desktop = ["ocel-readability/desktop"]
+
+[dependencies]
+dom-arena = { path = "../dom-arena", version = "0.1.0" }
+ocel-readability = { path = "../ocel-readability", version = "0.1.0" }
+taffy = { version = "0.14", default-features = false, features = ["alloc", "taffy_tree", "block_layout", "flexbox", "grid", "calc"] }
+lipos = { version = "0.5.1", default-features = false }
+lipos-raster = { version = "0.5.1", default-features = false }
+lipos-text = { version = "0.5.1", default-features = false }

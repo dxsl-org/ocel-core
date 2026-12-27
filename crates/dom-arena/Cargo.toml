@@ -1,0 +1,19 @@
+[package]
+name = "dom-arena"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/dom-arena"
+readme = "README.md"
+description = "Gosub-style no_std arena-backed DOM tree with NodeId and postcard DOM mutation protocol"
+keywords = ["dom", "html", "arena", "browser", "no-std"]
+categories = ["no-std", "data-structures", "web-programming"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+serde = { version = "1.0", default-features = false, features = ["alloc", "derive"] }
+postcard = { version = "1.0", default-features = false, features = ["alloc"] }
